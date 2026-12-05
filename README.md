@@ -17,7 +17,7 @@ aplicações full-stack, automatizo processos com IA e construo dashboards.
 
 | Projeto | O que é | Tecnologias |
 | ------- | ------- | ----------- |
-| [Micro-Calendly](https://github.com/trabalhocristofersilva-pixel/micro-calendly-portfolio) | SaaS de agendamentos com autenticação e prevenção de conflitos de horário — [ver demonstração](https://trabalhocristofersilva-pixel.github.io/micro-calendly-portfolio/) | Python, FastAPI, React, SQLite |
+| [Micro-Calendly](https://github.com/trabalhocristofersilva-pixel/micro-calendly-portfolio) | SaaS de agendamentos com autenticação e prevenção de conflitos de horário — [ver demonstração](https://trabalhocristofersilva-pixel.github.io/micro-calendly-demo/) | Python, FastAPI, React, SQLite |
 | [Painel de Atendimento e SLA](https://github.com/trabalhocristofersilva-pixel/painel-atendimento-sla) | Dashboard de tickets de suporte com métricas de SLA, filtros e exportação CSV | HTML, CSS, JavaScript, Chart.js |
 | [Automação de Suporte com IA](https://github.com/trabalhocristofersilva-pixel/automacao-ia-suporte) | Classifica chamados de suporte e sugere respostas, via API e demo no navegador | Python, FastAPI |
 
